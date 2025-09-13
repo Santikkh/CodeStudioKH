@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 539">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="79.96" y1="532.44" x2="570.43" y2="41.98" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1200ff"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="497.37" y1="407.28" x2="930.38" y2="-25.73" xlink:href="#linear-gradient"/>
+  </defs>
+  <polygon class="cls-1" points="568.45 40 513.33 124.93 457.55 210.88 450.71 221.43 389.96 315.03 272.27 496.36 43.89 496.36 268.62 220.87 338.95 134.67 416.18 40 568.45 40"/>
+  <polygon class="cls-2" points="996.11 40 696.74 412.34 629.15 496.36 627.07 499 623.62 496.36 545.07 435.41 513.33 410.77 457.55 367.47 457.55 255.86 470.13 236.49 513.33 169.91 513.33 270.01 605.82 341.81 801.7 40 996.11 40"/>
+</svg>
