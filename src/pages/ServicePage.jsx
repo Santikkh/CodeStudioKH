@@ -1,6 +1,6 @@
 // ServicePage.jsx
 import React from 'react';
-
+import { motion } from 'framer-motion';
 // Example of individual service card
 const ServiceCard = ({ title, description, icon }) => {
   return (
@@ -35,10 +35,24 @@ const services = [
   },
 ];
 
+// Animation variants
+  const fadeUp = {
+    hidden: { opacity: 0, y: 40 },
+    visible: { opacity: 1, y: 0 },
+  };
+
 const ServicePage = () => {
   return (
-    
+   
     <section  className="max-w-7xl mx-auto py-20 px-6 bg-gray-50">
+       <motion.div
+            className="flex flex-col"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.8, delay: 0.1 }}
+            variants={fadeUp}
+          >
       <div className="text-center mb-12 space-y-4">
         <h1 className="text-5xl font-bold bg-gradient-to-l from-indigo-600 via-fuchsia-600 to-blue-600 text-transparent bg-clip-text py-2">សេវាកម្មរបស់យើង</h1>
         <p className="text-gray-700 max-w-xl mx-auto">
@@ -56,7 +70,9 @@ const ServicePage = () => {
           />
         ))}
       </div>
+       </motion.div>
     </section>
+   
   );
 };
 

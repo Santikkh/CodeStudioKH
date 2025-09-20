@@ -103,11 +103,11 @@ export default function Header() {
                 />
               </label>
             </div>
-            <Link to="/">ទំព័រដើម</Link>
-            <Link to="/courses">ថ្នាក់សិក្សា</Link>
-            <Link to="/services">សេវាកម្ម</Link>
-            <Link to="/about">អំពី​ពួក​យើង</Link>
-            <Link to="/contact">ទំនាក់ទំនង</Link>
+            <Link to="/" className='hover:text-sky-600'>ទំព័រដើម</Link>
+            <Link to="/courses" className='hover:text-sky-600'>ថ្នាក់សិក្សា</Link>
+            <Link to="/service" className='hover:text-sky-600'>សេវាកម្ម</Link>
+            <Link to="/about" className='hover:text-sky-600'>អំពី​ពួក​យើង</Link>
+            <Link to="/contact" className='hover:text-sky-600'>ទំនាក់ទំនង</Link>
           </div>
         </nav>
       )}
